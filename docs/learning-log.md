@@ -13,18 +13,20 @@
 - What confused me: I mixed up the dice roll with frac. The roll only decides the branch, below 0.8 means fully declined, and frac is a separate number. I also thought the 0.3 to 0.7 range applied to the roll.
 
 
-2.2
-What I did: I built a Date table in DAX with CALENDAR, added Year, Month Number and Month Name columns, and sorted the month names by month number. I marked it as the date table and linked it to fact_claims on date_logged. Then I created five measures: Total Saved, Total Requested, Claims, Saving % and Avg Saving per Claim. My cards show £44.63k saved across 1,000 claims.
-
+2.1
+What I did.
 Why: A Date table lets the report group savings by month in the right order. I link on date_logged because a saving only exists once it is logged. Measures recalculate with whatever filter is applied, so the same figures work for any month, garage or charge type.
-
 What I learned:
-
 A column is calculated per row and stored. A measure is calculated on the fly from the current filters.
 DIVIDE is safer than / because it doesn’t error on zero.
 Measures can reuse other measures, which keeps the logic in one place.
-
 What confused me:
-
 The relationship said “one to many” instead of “many to one”. It’s the same relationship, and it only depends on which table I dragged from.
 I first thought date_logged was chosen for prediction. The dashboard is descriptive. It shows what happened, not what will happen.
+
+
+2.2
+What I did: I built the Overview page: five KPI cards, savings by month, savings by charge type, a garage table of mileage inflation, and savings by decline reason, each with a title and a one-line insight. I created a Mileage Claims measure and used it to filter out garages with too few mileage claims. I removed the AA logo so the project stays neutral.
+Why: Each chart answers one business question, and the insight line under it is the story. Filtering on mileage claims avoids small samples that look extreme by chance.
+What I learned: Volume and value differ. Excessive mileage is the most common decline reason, with 514 claims, but not chargeable under the agreement saves the most, at about £16k. Two garages, 53 and 9, sit near 39 percent mileage inflation against a 20.6 percent average. Clicking a bar cross-filters the whole page.
+What confused me: Fields landing in the wrong well, which gave me "count of charge type". The two percentage cards looking similar: 55.8 percent is the saving rate, 20.6 percent is mileage inflation. And garage 70 and 21 dropping out once the filter counted only mileage claims.
