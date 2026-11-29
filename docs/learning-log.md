@@ -30,3 +30,19 @@ What I did: I built the Overview page: five KPI cards, savings by month, savings
 Why: Each chart answers one business question, and the insight line under it is the story. Filtering on mileage claims avoids small samples that look extreme by chance.
 What I learned: Volume and value differ. Excessive mileage is the most common decline reason, with 514 claims, but not chargeable under the agreement saves the most, at about £16k. Two garages, 53 and 9, sit near 39 percent mileage inflation against a 20.6 percent average. Clicking a bar cross-filters the whole page.
 What confused me: Fields landing in the wrong well, which gave me "count of charge type". The two percentage cards looking similar: 55.8 percent is the saving rate, 20.6 percent is mileage inflation. And garage 70 and 21 dropping out once the filter counted only mileage claims.
+
+3.1
+What I did: I added a piggy bank icon and tidied the Overview page. I took a screenshot, wrote the README with findings, the data model and DAX measures, and pushed it to GitHub. I fixed a broken image link caused by Paint saving the file as overview.png.png. I corrected the tools list to say the Python generator was AI-assisted, updated my CV, and added the project to LinkedIn. I also removed the Dispatch Operations Dashboard from my Projects section.
+
+Why: A hiring manager reads the README and CV first, so both have to be accurate. I didn't write the Python, so I shouldn't claim it. The dispatch dashboard used confidential AA data that I can't show, so it doesn't belong in a personal projects list.
+
+What I learned:
+
+A README should state the problem, the findings and the design decisions, not only list the files.
+File extensions can hide a double .png.png, and GitHub links need exact file names.
+Be honest about which skills are mine, and about what AI helped with. I can still explain the logic.
+Public projects shouldn't point to confidential or inaccessible work.
+
+What confused me: Why the screenshot showed as a broken image on GitHub, and how to turn on file name extensions in File Explorer. I also wasn't sure at first whether I'd used Python in this project.
+
+Still to do: the layout reflection (what I'd change with another hour), and the week's questions and job ad research.
